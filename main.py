@@ -1,6 +1,5 @@
 from dotenv import load_dotenv
 import requests
-import os
 load_dotenv()
 
 from langchain.agents import create_agent
