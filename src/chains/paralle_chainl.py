@@ -5,7 +5,7 @@ from langchain_core.runnables import RunnableLambda,RunnableParallel
 from dotenv import load_dotenv
 load_dotenv()
 
-model = ChatMistralAI(model_name="mistral-medium",temperature=0)
+model = ChatMistralAI(model_name="mistral-large-2402",temperature=0)
 
 #prompt template for a movie summary
 summary_template = ChatPromptTemplate.from_messages([
@@ -39,7 +39,7 @@ characters_branch_chain = RunnableLambda(lambda x : character_analysis(x)) | mod
 
 # combine analysis into final post
 def combine_analysis(plot_analysis,character_analysis):
-    return f"Plot_analysis:\n{plot_analysis}\n\n\nCharacter_analysis:\n{character_analysis}"
+    return f"PLOT_ANALYSIS:\n{plot_analysis}\n\n\nCHARACTER_ANALYSIS:\n{character_analysis}"
 
 # create a combined chain using Langchain expression language (LCEL)
 chain = (
@@ -50,6 +50,6 @@ chain = (
     | RunnableLambda(lambda x : combine_analysis(x["branches"]["plot"],x["branches"]["character"]))
 )
 
-result = chain.invoke({"movie_name":"Avengers Endgame"})
+result = chain.invoke({"movie_name":"Squid Game"})
 
 print(result)
