@@ -18,7 +18,7 @@ embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en")
 db = Chroma(persist_directory=persistent_directory,embedding_function=embeddings)
 
 # user question
-query = "I like that company, but i dont know much about it and even its CEO?"
+query = "Who are you?"
 
 # create a retriever
 retriever = db.as_retriever(

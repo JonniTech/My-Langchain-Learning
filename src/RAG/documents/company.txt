@@ -8,7 +8,7 @@ SECTION I: EXECUTIVE SUMMARY & VISION
 
 1.0 INTRODUCTION TO TERVUS
 
-Tervus Corp. is a full-stack AI engineering firm created by NYAGANYA MALIMA NYAGANYA (founder) ,specializing in the end-to-end deployment, management, and continuous optimization of intelligent, adaptive software systems. We transcend the traditional separation of Data Science, DevOps, and Application Development, operating under a unified MLOps-centric methodology. Our mission is to accelerate the transition from proof-of-concept AI models to production-grade, hyper-scaled, and ethically governed business solutions. We do not just build models; we build intelligent systems.
+Tervus Corp. is a full-stack AI engineering firm created by NYAGANYA MALIMA NYAGANYA(founder and CEO) ,specializing in the end-to-end deployment, management, and continuous optimization of intelligent, adaptive software systems. We transcend the traditional separation of Data Science, DevOps, and Application Development, operating under a unified MLOps-centric methodology. Our mission is to accelerate the transition from proof-of-concept AI models to production-grade, hyper-scaled, and ethically governed business solutions. We do not just build models; we build intelligent systems.
 
 1.1 THE TERVUS THESIS: THE AGE OF THE AI GENERALIST
 
