@@ -18,7 +18,7 @@ embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en")
 db = Chroma(persist_directory=persistent_directory,embedding_function=embeddings)
 
 # user question
-query = "Who are you?"
+query = "What is Tervus is a football club or what?"
 
 # create a retriever
 retriever = db.as_retriever(
@@ -37,7 +37,7 @@ template = ChatPromptTemplate.from_messages(
     ]
 )
 
-model = ChatMistralAI(model_name="mistral-small-2402")
+model = ChatMistralAI(model_name="pixtral-12b-2409")
 
 chain = template | model | StrOutputParser()
 
